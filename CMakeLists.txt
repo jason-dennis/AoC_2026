@@ -4,5 +4,6 @@ project(AoC)
 set(CMAKE_CXX_STANDARD 26)
 
 add_executable(AoC main.cpp
-        day1/day1.cpp)
-include_directories(day1)
+        day1/day1.cpp
+        day2/day2.cpp)
+include_directories(day1 day2)

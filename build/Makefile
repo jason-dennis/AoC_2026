@@ -160,6 +160,30 @@ day1/day1.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/AoC.dir/build.make CMakeFiles/AoC.dir/day1/day1.cpp.s
 .PHONY : day1/day1.cpp.s
 
+day2/day2.o: day2/day2.cpp.o
+.PHONY : day2/day2.o
+
+# target to build an object file
+day2/day2.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AoC.dir/build.make CMakeFiles/AoC.dir/day2/day2.cpp.o
+.PHONY : day2/day2.cpp.o
+
+day2/day2.i: day2/day2.cpp.i
+.PHONY : day2/day2.i
+
+# target to preprocess a source file
+day2/day2.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AoC.dir/build.make CMakeFiles/AoC.dir/day2/day2.cpp.i
+.PHONY : day2/day2.cpp.i
+
+day2/day2.s: day2/day2.cpp.s
+.PHONY : day2/day2.s
+
+# target to generate assembly for a file
+day2/day2.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AoC.dir/build.make CMakeFiles/AoC.dir/day2/day2.cpp.s
+.PHONY : day2/day2.cpp.s
+
 main.o: main.cpp.o
 .PHONY : main.o
 
@@ -197,6 +221,9 @@ help:
 	@echo "... day1/day1.o"
 	@echo "... day1/day1.i"
 	@echo "... day1/day1.s"
+	@echo "... day2/day2.o"
+	@echo "... day2/day2.i"
+	@echo "... day2/day2.s"
 	@echo "... main.o"
 	@echo "... main.i"
 	@echo "... main.s"
