@@ -10,6 +10,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/dede/Projects/AoC/day1/day1.cpp" "CMakeFiles/AoC.dir/day1/day1.cpp.o" "gcc" "CMakeFiles/AoC.dir/day1/day1.cpp.o.d"
   "/home/dede/Projects/AoC/day2/day2.cpp" "CMakeFiles/AoC.dir/day2/day2.cpp.o" "gcc" "CMakeFiles/AoC.dir/day2/day2.cpp.o.d"
+  "/home/dede/Projects/AoC/day3/day3.cpp" "CMakeFiles/AoC.dir/day3/day3.cpp.o" "gcc" "CMakeFiles/AoC.dir/day3/day3.cpp.o.d"
   "/home/dede/Projects/AoC/main.cpp" "CMakeFiles/AoC.dir/main.cpp.o" "gcc" "CMakeFiles/AoC.dir/main.cpp.o.d"
   "" "AoC" "gcc" "CMakeFiles/AoC.dir/link.d"
   )
