@@ -7,6 +7,7 @@
 #include <string>
 #include <unordered_map>
 #include <algorithm>
+#include <array>
 void solve() {
     std::ifstream fin("day2/input.txt");
     std::string WAIPOINTS{"roygbv"};
@@ -16,19 +17,24 @@ void solve() {
     std::string program;
     fin>>program;
 
-    auto rearrange =[&WAIPOINTS, &program]() {
+    auto rearrange = [&WAIPOINTS, &program]() {
+        std::array<std::size_t, 256> cnt{};
+        for (unsigned char c : program) ++cnt[c];
 
-        std::string transform ="";
-        int frq_r = std::count_if(program.begin(),program.end(),[](char x){return x == 'r';});
-        for (const auto waipoint : WAIPOINTS) {
-            for (const auto p : program) {
-                if (p == waipoint) {
-                    transform.push_back(p);
-                }
-            }
+        std::size_t pos = 0;
+        auto put = [&](char c) {
+            std::size_t k = cnt[static_cast<unsigned char>(c)];
+            std::fill_n(program.begin() + pos, k, c);
+            pos += k;
+        };
+
+        if (!WAIPOINTS.empty()) {
+            put(WAIPOINTS[0]);
+            for (std::size_t i = WAIPOINTS.size() - 1; i > 0; --i)
+                put(WAIPOINTS[i]);
         }
-        std::reverse(transform.begin() + frq_r, transform.end());
-        program = std::move(transform);
+
+        program.resize(pos);
     };
     rearrange();
     int ans{};
