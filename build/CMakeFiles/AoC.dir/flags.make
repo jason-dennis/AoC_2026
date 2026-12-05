@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_DEFINES = 
 
-CXX_INCLUDES = -I/home/dede/Projects/AoC/day1 -I/home/dede/Projects/AoC/day2 -I/home/dede/Projects/AoC/day3
+CXX_INCLUDES = -I/home/dede/Projects/AoC/day1 -I/home/dede/Projects/AoC/day2 -I/home/dede/Projects/AoC/day3 -I/home/dede/Projects/AoC/day4
 
 CXX_FLAGS = -std=gnu++26
 

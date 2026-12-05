@@ -7,5 +7,7 @@ add_executable(AoC main.cpp
         day1/day1.cpp
         day2/day2.cpp
         day3/day3.cpp
-        day3/day3.h)
-include_directories(day1 day2 day3)
+        day3/day3.h
+        day4/day4.h
+        day4/day4.cpp)
+include_directories(day1 day2 day3 day4)

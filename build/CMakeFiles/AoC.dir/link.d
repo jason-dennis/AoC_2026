@@ -6,6 +6,7 @@ AoC: \
   CMakeFiles/AoC.dir/day1/day1.cpp.o \
   CMakeFiles/AoC.dir/day2/day2.cpp.o \
   CMakeFiles/AoC.dir/day3/day3.cpp.o \
+  CMakeFiles/AoC.dir/day4/day4.cpp.o \
   /usr/lib/gcc/x86_64-redhat-linux/16/libstdc++.so \
   /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/libm.so \
   /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/libm.so \
@@ -54,6 +55,8 @@ CMakeFiles/AoC.dir/day1/day1.cpp.o:
 CMakeFiles/AoC.dir/day2/day2.cpp.o:
 
 CMakeFiles/AoC.dir/day3/day3.cpp.o:
+
+CMakeFiles/AoC.dir/day4/day4.cpp.o:
 
 /usr/lib/gcc/x86_64-redhat-linux/16/libstdc++.so:
 
