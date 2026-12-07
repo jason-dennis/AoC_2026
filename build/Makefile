@@ -256,6 +256,30 @@ day5/day5.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/AoC.dir/build.make CMakeFiles/AoC.dir/day5/day5.cpp.s
 .PHONY : day5/day5.cpp.s
 
+day6/day6.o: day6/day6.cpp.o
+.PHONY : day6/day6.o
+
+# target to build an object file
+day6/day6.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AoC.dir/build.make CMakeFiles/AoC.dir/day6/day6.cpp.o
+.PHONY : day6/day6.cpp.o
+
+day6/day6.i: day6/day6.cpp.i
+.PHONY : day6/day6.i
+
+# target to preprocess a source file
+day6/day6.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AoC.dir/build.make CMakeFiles/AoC.dir/day6/day6.cpp.i
+.PHONY : day6/day6.cpp.i
+
+day6/day6.s: day6/day6.cpp.s
+.PHONY : day6/day6.s
+
+# target to generate assembly for a file
+day6/day6.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AoC.dir/build.make CMakeFiles/AoC.dir/day6/day6.cpp.s
+.PHONY : day6/day6.cpp.s
+
 main.o: main.cpp.o
 .PHONY : main.o
 
@@ -305,6 +329,9 @@ help:
 	@echo "... day5/day5.o"
 	@echo "... day5/day5.i"
 	@echo "... day5/day5.s"
+	@echo "... day6/day6.o"
+	@echo "... day6/day6.i"
+	@echo "... day6/day6.s"
 	@echo "... main.o"
 	@echo "... main.i"
 	@echo "... main.s"

@@ -13,6 +13,7 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/dede/Projects/AoC/day3/day3.cpp" "CMakeFiles/AoC.dir/day3/day3.cpp.o" "gcc" "CMakeFiles/AoC.dir/day3/day3.cpp.o.d"
   "/home/dede/Projects/AoC/day4/day4.cpp" "CMakeFiles/AoC.dir/day4/day4.cpp.o" "gcc" "CMakeFiles/AoC.dir/day4/day4.cpp.o.d"
   "/home/dede/Projects/AoC/day5/day5.cpp" "CMakeFiles/AoC.dir/day5/day5.cpp.o" "gcc" "CMakeFiles/AoC.dir/day5/day5.cpp.o.d"
+  "/home/dede/Projects/AoC/day6/day6.cpp" "CMakeFiles/AoC.dir/day6/day6.cpp.o" "gcc" "CMakeFiles/AoC.dir/day6/day6.cpp.o.d"
   "/home/dede/Projects/AoC/main.cpp" "CMakeFiles/AoC.dir/main.cpp.o" "gcc" "CMakeFiles/AoC.dir/main.cpp.o.d"
   "" "AoC" "gcc" "CMakeFiles/AoC.dir/link.d"
   )

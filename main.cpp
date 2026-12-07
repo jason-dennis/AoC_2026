@@ -1,8 +1,8 @@
 #include <bits/stdc++.h>
 // #include <day1.h>
 // #include <day2.h>
-#include <day5.h>
+#include <day6.h>
 int main() {
-    day5();
+    day6();
     return 0;
 }

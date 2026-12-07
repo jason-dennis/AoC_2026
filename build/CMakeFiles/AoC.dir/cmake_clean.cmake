@@ -12,6 +12,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/AoC.dir/day4/day4.cpp.o.d"
   "CMakeFiles/AoC.dir/day5/day5.cpp.o"
   "CMakeFiles/AoC.dir/day5/day5.cpp.o.d"
+  "CMakeFiles/AoC.dir/day6/day6.cpp.o"
+  "CMakeFiles/AoC.dir/day6/day6.cpp.o.d"
   "CMakeFiles/AoC.dir/main.cpp.o"
   "CMakeFiles/AoC.dir/main.cpp.o.d"
 )

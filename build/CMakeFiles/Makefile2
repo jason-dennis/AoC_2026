@@ -85,12 +85,12 @@ clean: CMakeFiles/AoC.dir/clean
 CMakeFiles/AoC.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/AoC.dir/build.make CMakeFiles/AoC.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/AoC.dir/build.make CMakeFiles/AoC.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dede/Projects/AoC/build/CMakeFiles --progress-num=1,2,3,4,5,6,7 "Built target AoC"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dede/Projects/AoC/build/CMakeFiles --progress-num=1,2,3,4,5,6,7,8 "Built target AoC"
 .PHONY : CMakeFiles/AoC.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/AoC.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/dede/Projects/AoC/build/CMakeFiles 7
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/dede/Projects/AoC/build/CMakeFiles 8
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/AoC.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/dede/Projects/AoC/build/CMakeFiles 0
 .PHONY : CMakeFiles/AoC.dir/rule
@@ -102,7 +102,7 @@ AoC: CMakeFiles/AoC.dir/rule
 # codegen rule for target.
 CMakeFiles/AoC.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/AoC.dir/build.make CMakeFiles/AoC.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dede/Projects/AoC/build/CMakeFiles --progress-num=1,2,3,4,5,6,7 "Finished codegen for target AoC"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dede/Projects/AoC/build/CMakeFiles --progress-num=1,2,3,4,5,6,7,8 "Finished codegen for target AoC"
 .PHONY : CMakeFiles/AoC.dir/codegen
 
 # clean rule for target.

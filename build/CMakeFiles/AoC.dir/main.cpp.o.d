@@ -328,4 +328,4 @@ CMakeFiles/AoC.dir/main.cpp.o: /home/dede/Projects/AoC/main.cpp \
  /usr/include/c++/16/stdfloat /usr/include/c++/16/contracts \
  /usr/include/c++/16/debugging /usr/include/c++/16/inplace_vector \
  /usr/include/c++/16/meta /usr/include/c++/16/stdbit.h \
- /usr/include/c++/16/stdckdint.h /home/dede/Projects/AoC/day5/day5.h
+ /usr/include/c++/16/stdckdint.h /home/dede/Projects/AoC/day6/day6.h

@@ -1,1 +1,1 @@
-/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/AoC.dir/link.d CMakeFiles/AoC.dir/main.cpp.o CMakeFiles/AoC.dir/day1/day1.cpp.o CMakeFiles/AoC.dir/day2/day2.cpp.o CMakeFiles/AoC.dir/day3/day3.cpp.o CMakeFiles/AoC.dir/day4/day4.cpp.o CMakeFiles/AoC.dir/day5/day5.cpp.o -o AoC
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/AoC.dir/link.d CMakeFiles/AoC.dir/main.cpp.o CMakeFiles/AoC.dir/day1/day1.cpp.o CMakeFiles/AoC.dir/day2/day2.cpp.o CMakeFiles/AoC.dir/day3/day3.cpp.o CMakeFiles/AoC.dir/day4/day4.cpp.o CMakeFiles/AoC.dir/day5/day5.cpp.o CMakeFiles/AoC.dir/day6/day6.cpp.o -o AoC
